@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}" data-bs-theme="dark">
+  <head>
+{% include meta.html %}
+
+{% include title.html %}
+
+{% include css.html %}
+
+{% include favicons.html %}
+
+{% include open-graph.html %}
+  </head>
+  <body>
+{% include navbar.html %}
+
+    <main id="content" role="main" class="container">
+      <div class="container maincontent">
+{{ content }}
+      </div>
+    </main>
+
+{% include scripts.html %}
+  </body>
+</html>

@@ -8,7 +8,7 @@ kramdown:
   footnote_backlink: "" # do not use backlink for footnotes
 
 # Permalinks
-permalink:      pretty
+permalink:    /:categories/:year/:month/:day/:title
 
 # Server
 source:           "."
@@ -51,7 +51,8 @@ sass:
 
 # Social
 title:              Society for LGBTQ Philosophy
-#description:        ""
+description:        "Making Philosophy Queer Again"
+image:              "/assets/og.jpeg"
 #twitter:            getbootstrap
 #authors:            ""
 #image:              ""
